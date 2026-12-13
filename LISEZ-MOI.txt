@@ -1,0 +1,9 @@
+KENELA 2026 — VERSION HTML
+
+Extrayez l’archive, puis ouvrez index.html pour voir le site.
+Pour publier, téléversez index.html et tous les autres fichiers et dossiers
+ensemble dans le dossier public de votre hébergement. Conservez leurs chemins.
+Aucune installation ni compilation n’est nécessaire.
+
+La balise noindex de la version publiée est conservée dans index.html.
+Elle demande aux moteurs de recherche de ne pas indexer le site.
